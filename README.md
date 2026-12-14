@@ -10,7 +10,7 @@ Each tool has its own repository with its source, tests and releases. This repos
 | Tool | Version | What it does | Path |
 | --- | --- | --- | --- |
 | [Menu&nbsp;Step](https://github.com/ktnkv/td-par-menu-step) | [0.1.0](https://github.com/ktnkv/td-par-menu-step/releases/tag/v0.1.0) | Steps through a menu parameter with the arrow keys. | `/tools/menustep` |
-| [Promote](https://github.com/ktnkv/td-par-promoter) | [0.6.4](https://github.com/ktnkv/td-par-promoter/releases/tag/v0.6.4) | Lifts a parameter up through its ancestor COMPs in one drag. | `/tools/promote` |
+| [Promote](https://github.com/ktnkv/td-par-promoter) | [0.7.0](https://github.com/ktnkv/td-par-promoter/releases/tag/v0.7.0) | Lifts a parameter up through its ancestor COMPs in one drag. | `/tools/promote` |
 | [Size&nbsp;Guard](https://github.com/ktnkv/td-op-size-guard) | [0.1.2](https://github.com/ktnkv/td-op-size-guard/releases/tag/v0.1.2) | Keeps every operator tile in the network editor at one size. | `/tools/sizeguard` |
 <!-- tools:end -->
 

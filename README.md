@@ -9,6 +9,7 @@ Each tool has its own repository with its source, tests and releases. This repos
 <!-- tools:start -->
 | Tool | Version | What it does | Path |
 | --- | --- | --- | --- |
+| [Mac&nbsp;Auto&nbsp;Fullscreen](https://github.com/ktnkv/td-mac-auto-fullscreen) | [0.1.0](https://github.com/ktnkv/td-mac-auto-fullscreen/releases/tag/v0.1.0) | Puts the TouchDesigner Designer window into native macOS Full-Screen when a project opens. | `/tools/mac_auto_fullscreen` |
 | [Menu&nbsp;Step](https://github.com/ktnkv/td-par-menu-step) | [0.1.0](https://github.com/ktnkv/td-par-menu-step/releases/tag/v0.1.0) | Steps through a menu parameter with the arrow keys. | `/tools/menustep` |
 | [Promote](https://github.com/ktnkv/td-par-promoter) | [0.7.0](https://github.com/ktnkv/td-par-promoter/releases/tag/v0.7.0) | Lifts a parameter up through its ancestor COMPs in one drag. | `/tools/promote` |
 | [Size&nbsp;Guard](https://github.com/ktnkv/td-op-size-guard) | [0.1.2](https://github.com/ktnkv/td-op-size-guard/releases/tag/v0.1.2) | Keeps every operator tile in the network editor at one size. | `/tools/sizeguard` |

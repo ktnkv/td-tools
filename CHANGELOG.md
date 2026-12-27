@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.3.0
+
+### Added
+
+- Mac Auto Fullscreen 0.1.0: puts the TouchDesigner Designer window into native macOS Full-Screen when a project opens.
+
 ## 0.2.0
 
 ### Changed

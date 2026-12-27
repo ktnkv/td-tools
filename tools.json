@@ -1,6 +1,14 @@
 {
-  "version": "0.2.0",
+  "version": "0.3.0",
   "tools": [
+    {
+      "title": "Mac Auto Fullscreen",
+      "name": "mac_auto_fullscreen",
+      "repo": "ktnkv/td-mac-auto-fullscreen",
+      "tox": "MacAutoFullscreen",
+      "version": "0.1.0",
+      "description": "Puts the TouchDesigner Designer window into native macOS Full-Screen when a project opens."
+    },
     {
       "title": "Menu Step",
       "name": "menustep",
